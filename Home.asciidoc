@@ -1,5 +1,5 @@
 # ddns-action
-ifdef::env-github,env-browser[:outfilesuffix: .adoc]
+ifdef::env-github,env-browser[:outfilesuffix: .asciidoc]
 
 DDNS(Distributed Domain Name System) update action. Currently, it supports ENS and CNS.
 
