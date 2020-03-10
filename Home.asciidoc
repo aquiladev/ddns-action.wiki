@@ -1,5 +1,3 @@
-# ddns-action
-
 DDNS(Distributed Domain Name System) update action. Currently, it supports ENS and CNS.
 
 image::https://github.com/aquiladev/ddns-action/blob/master/assets/ddns-action.png[ddns-action]
