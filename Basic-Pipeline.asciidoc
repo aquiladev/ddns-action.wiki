@@ -1,4 +1,7 @@
-#### Step 1: Open GitHub repository -> Actions -> `New Workflow` -> `Set up a workflow yourself`
+#### Step 1: Create pipeline
+
+Open GitHub repository -> Actions -> `New Workflow` -> `Set up a workflow yourself`
+
 [.text-center]
 image::assets/create-pipeline.png[create-pipeline]
 
@@ -34,7 +37,7 @@ steps:
   - run: npm run build
 ```
 
-There will be a build artifact on a runner after these steps (usually in directory `build` or `dist`).
+Then you need to commit your `main.yml` by pressing `Start commit` button.
 
 - - -
 [.text-center]
