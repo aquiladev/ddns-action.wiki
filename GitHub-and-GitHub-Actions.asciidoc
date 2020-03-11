@@ -11,3 +11,7 @@ image::assets/github-actions.jpg[github-action]
 link:https://github.com/features/actions[**GitHub Actions**] enables everyone to create custom software development life cycle (SDLC) workflows directly in the GitHub repository.
 
 Since GitHub introduced Actions, a single commit is needed to create a pipeline for a DApp. You do not need to use 3rd party services for that anymore.
+
+- - -
+[.text-center]
+link:Home[<< Home] | link:IPFS[IPFS >>]
