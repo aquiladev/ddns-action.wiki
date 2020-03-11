@@ -1,0 +1,41 @@
+#### Step 1: Open GitHub repository -> Actions -> `New Workflow` -> `Set up a workflow yourself`
+[.text-center]
+image::assets/create-pipeline.png[create-pipeline]
+
+#### Step 2: Modify `main.yml` file
+
+** Define a trigger of the pipeline (e.g. only on `master` branch)
+```
+on:
+  push:
+    branches:
+    - master
+```
+
+** Leave the definition of the job and run environment
+```
+jobs:
+  build:
+    runs-on: ubuntu-latest
+```
+
+** Define prep-steps
+```
+steps:
+  - uses: actions/checkout@v2
+  
+  - name: Setup Node
+    uses: actions/setup-node@v1
+    with:
+      node-version: '10.x'
+  
+  - run: npm ci
+  
+  - run: npm run build
+```
+
+There will be a build artifact on a runner after these steps (usually in directory `build` or `dist`).
+
+- - -
+[.text-center]
+link:GitHub%20and%20GitHub%20Actions[<< GitHub and GitHub Actions] | link:IPFS[IPFS >>]

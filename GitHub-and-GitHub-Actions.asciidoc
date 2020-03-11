@@ -14,4 +14,4 @@ Since GitHub introduced Actions, a single commit is needed to create a pipeline 
 
 - - -
 [.text-center]
-link:Home[<< Home] | link:IPFS[IPFS >>]
+link:Home[<< Home] | link:Basic%20Pipeline[Basic Pipeline for a DApp >>]

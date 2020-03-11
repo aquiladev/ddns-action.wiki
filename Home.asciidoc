@@ -5,11 +5,12 @@ image::assets/ddns-action.jpg[ddns-action]
 
 1. Getting started
   * link:GitHub%20and%20GitHub%20Actions[GitHub and GitHub Actions]
+    - link:Basic%20Pipeline[Basic Pipeline for a DApp]
   * link:IPFS[IPFS]
   * link:ENS[ENS]
     - link:Registering%20ETH%020name[Registering a .ETH Name]
     - link:Setup%20Pipeline%20ETH[Setup pipeline with .ETH update]
-  * CNS
+  * link:CNS[CNS]
     - Buying and configuring domain name
     - Updating CNS in a pipeline
 2. Configuration

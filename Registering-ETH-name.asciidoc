@@ -27,5 +27,3 @@ image::assets/eth-resolver-ens.png[ETH Resolver]
 - - -
 [.text-center]
 link:ENS[<< ENS] | link:Setup%20Pipeline%20ETH[Setup pipeline with .ETH update >>]
-
-**NOTE:** The ENS name should be configured, it should have a resolver.
