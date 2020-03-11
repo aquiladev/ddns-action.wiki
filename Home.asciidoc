@@ -8,7 +8,7 @@ image::assets/ddns-action.jpg[ddns-action]
   * link:IPFS[IPFS]
   * link:ENS[ENS]
     - link:Registering%20ETH%020name[Registering a .ETH Name]
-    - Updating ENS in a pipeline
+    - link:Setup%20Pipeline%20ETH[Setup pipeline with .ETH update]
   * CNS
     - Buying and configuring domain name
     - Updating CNS in a pipeline

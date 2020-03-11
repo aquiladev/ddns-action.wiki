@@ -1,3 +1,31 @@
-Take a look at this link:https://medium.com/the-ethereum-name-service/step-by-step-guide-to-registering-a-eth-name-on-the-new-ens-registrar-c07d3ab9d6a6[step-by-step tutorial] for rgistering .ETH name.
+This shortened guide will give you instructions of how to register a new .ETH name.
+For more detaild take a look at this link:https://medium.com/the-ethereum-name-service/step-by-step-guide-to-registering-a-eth-name-on-the-new-ens-registrar-c07d3ab9d6a6[step-by-step tutorial] for rgistering .ETH name.
+
+#### Step 1: Open your Ethereum-enabled browser
+On desktop, this could be Chrome with the extension MetaMask, or the browser Brave with MetaMask (which comes built-in) enabled.
+
+#### Step 2: Navigate to the ENS Manager
+In your browser, go to link:https://app.ens.domains[app.ens.domains]
+
+#### Step 3: Search for your desired .eth name
+image::assets/eth-ens.jpg[ETH]
+
+#### Step 4: Start the registration process
+Click the blue `Request To Register` button on the bottom right. A box should pop up from MetaMask asking you to confirm the transaction. Click the `Confirm` button to confirm it.
+
+#### Step 5: Wait
+The waiting period is required to ensure another person hasn't tried to register the same name
+
+#### Step 6: Finish registration
+Once your wait time is over, orange text will appear that says `Click register to move to the 3rd step`. Click the blue next to it that says `Register`.
+
+#### Step 7: Set Relosver
+After registration is completed you need to set Resolver.
+
+image::assets/eth-resolver-ens.png[ETH Resolver]
+
+- - -
+[.text-center]
+link:ENS[<< ENS] | link:Setup%20Pipeline%20ETH[Setup pipeline with .ETH update >>]
 
 **NOTE:** The ENS name should be configured, it should have a resolver.
