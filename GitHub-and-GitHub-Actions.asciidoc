@@ -1,0 +1,13 @@
+[.text-center]
+image::assets/github-os.jpg[ddns-action]
+**GitHub** provides hosting for software development version control using Git. GitHub is the largest host of source code in the world link:https://en.wikipedia.org/wiki/GitHub#cite_note-11[^[1\]^].
+
+A link:https://en.wikipedia.org/wiki/Decentralized_application[decentralized application] (DApp, dApp, Dapp, or dapp) is a computer application that runs on a distributed computing system. DApps have been popularized by distributed ledger technologies (DLT) such as the Ethereum Blockchain, where DApps are often referred to as smart contracts.
+
+Many DApps are open-sourced, most of them are hosted in GitHub. That is why it is important to have proper tooling for delivering DApps.
+
+[.text-center]
+image::assets/github-actions.jpg[github-action]
+link:https://github.com/features/actions[**GitHub Actions**] enables everyone to create custom software development life cycle (SDLC) workflows directly in the GitHub repository.
+
+Since GitHub introduced Actions, a single commit is needed to create a pipeline for a DApp. You do not need to use 3rd party services for that anymore.

@@ -1,0 +1,3 @@
+Take a look at this link:https://medium.com/the-ethereum-name-service/step-by-step-guide-to-registering-a-eth-name-on-the-new-ens-registrar-c07d3ab9d6a6[step-by-step tutorial] for rgistering .ETH name.
+
+**NOTE:** The ENS name should be configured, it should have a resolver.
