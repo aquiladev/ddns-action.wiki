@@ -78,4 +78,4 @@ image::assets/github-pipeline-details.png[github-pipeline-details]
 
 - - -
 [.text-center]
-link:Registering%20ETH%20name[<< Registering a .ETH Name] | link:ens/Access%20DApp%20ENS[How to access a DApp after ENS update? >>]
+link:Registering%20ETH%20name[<< Registering a .ETH Name] | link:Access%20DApp%20ENS[How to access a DApp after ENS update? >>]

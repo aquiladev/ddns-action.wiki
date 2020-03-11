@@ -2,8 +2,8 @@ After a link:Setup%20Pipeline%20ETH[successful run] of pipeline, you should be a
 
 In order to check updates IPFS hash in ENS, you can open https://app.ens.domains
 [.text-center]
-image::../assets/ens-domain.png[ens-domain]
+image::assets/ens-domain.png[ens-domain]
 
 Access your DApp through http://eth.link
 [.text-center]
-image::../assets/eth-access.png[eth-access]
+image::assets/eth-access.png[eth-access]
