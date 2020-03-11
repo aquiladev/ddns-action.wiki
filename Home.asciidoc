@@ -11,6 +11,7 @@ image::assets/ddns-action.jpg[ddns-action]
   * link:ENS[ENS]
     - link:Registering%20ETH%020name[Registering a .ETH Name]
     - link:Setup%20Pipeline%20ETH[Setup pipeline with .ETH update]
+    - link:Access%20DAPP%20ENS[How to access a DApp after .ETH update?]
   * link:CNS[CNS]
     - Buying and configuring domain name
     - Updating CNS in a pipeline

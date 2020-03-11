@@ -11,6 +11,8 @@ In order to use it, you need to add step to `main.yml`.
 
 There will be a build artifact on a runner after link:Basic%20Pipeline[steps] (usually in directory `build` or `dist`). You need to pass the directory as a `path` parameter.
 
+The step will have `hash` output — it is needed for later use. Token `${{ steps.upload.outputs.hash }}` can be used in next steps where `upload` is the id of current step.
+
 - - -
 [.text-center]
 link:IPFS[<< IPFS] | link:ENS[ENS >>]
