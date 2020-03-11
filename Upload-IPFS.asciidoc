@@ -1,0 +1,16 @@
+There is a GitHub Action which allows to link:https://github.com/marketplace/actions/upload-to-ipfs[upload a DApp to IPFS] on Marketplace.
+
+In order to use it, you need to add step to `main.yml`.
+
+```
+- uses: aquiladev/ipfs-action@v0.1.1
+  id: upload
+  with:
+    path: ./build
+```
+
+There will be a build artifact on a runner after link:Basic%20Pipeline[steps] (usually in directory `build` or `dist`). You need to pass the directory as a `path` parameter.
+
+- - -
+[.text-center]
+link:IPFS[<< IPFS] | link:ENS[ENS >>]

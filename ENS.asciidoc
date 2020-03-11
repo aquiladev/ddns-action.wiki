@@ -8,4 +8,4 @@ DDNS update is GitHub Action, which allows updating ENS name.
 
 - - -
 [.text-center]
-link:IPFS[<< IPFS] | link:Registering%20ETH%20name[Registering a .ETH Name >>]
+link:Upload%20IPFS[<< Upload to IPFS] | link:Registering%20ETH%20name[Registering a .ETH Name >>]

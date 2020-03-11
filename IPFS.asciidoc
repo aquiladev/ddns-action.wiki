@@ -5,9 +5,6 @@ link:https://en.wikipedia.org/wiki/InterPlanetary_File_System[InterPlanetary Fil
 
 IPFS allows users to not only receive but host content, in a similar manner to BitTorrent. As opposed to a centrally located server, IPFS is built around a decentralized system of user-operators who hold a portion of the overall data, creating a resilient system of file storage and sharing. Any user in the network can serve a file by its content address, and other peers in the network can find and request that content from any node who has it using a distributed hash table (DHT).
 
-### GitHub Action
-There is a GitHub Action which allows to link:https://github.com/marketplace/actions/upload-to-ipfs[upload a DApp to IPFS] on Marketplace.
-
 - - -
 [.text-center]
-link:GitHub%20and%20GitHub%20Actions[<< GitHub and GitHub Actions] | link:ENS[ENS >>]
+link:GitHub%20and%20GitHub%20Actions[<< GitHub and GitHub Actions] | link:Upload%20IPFS[Upload to IPFS >>]

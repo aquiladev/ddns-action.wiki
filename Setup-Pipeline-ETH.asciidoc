@@ -6,4 +6,4 @@
 
 - - -
 [.text-center]
-link:Registering%20ETH%020name[<< Registering a .ETH Name] | link:CNS[CNS >>]
+link:Registering%20ETH%20name[<< Registering a .ETH Name] | link:CNS[CNS >>]
