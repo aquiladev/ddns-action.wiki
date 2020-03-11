@@ -3,7 +3,7 @@ DDNS(Distributed Domain Name System) update action. Currently, it supports ENS a
 image::https://github.com/aquiladev/ddns-action/blob/master/assets/ddns-action.png[ddns-action]
 
 1. Getting started
-  * link:GitHub%20Actions[GitHub and GitHub Actions]
+  * link:GitHub%20and%20GitHub%20Actions[GitHub and GitHub Actions]
   * IPFS
   * ENS
     - Buying and configuring domain name
