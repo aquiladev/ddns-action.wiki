@@ -17,6 +17,10 @@ image::assets/ddns-action.jpg[ddns-action]
     - link:Setup%20Pipeline%20CRYPTO[Setup pipeline with .CRYPTO update]
     - link:Access%20DApp%20CNS[How to access a DApp after .CRYPTO update?]
 2. link:Configuration[Configuration]
+3. References:
+  * link:https://medium.com/@sergiibomko/ens-update-automation-25c9e706b9d2[ENS update automation]
+  * link:https://medium.com/@sergiibomko/cns-update-automation-be559ba2cbc4[CNS update automation]
+  * link:https://medium.com/coinmonks/dapps-pipeline-ipfs-ens-cbb4f2de15c2[DApp’s pipeline (IPFS + ENS)]
 
 - - -
 [.text-center]
