@@ -9,4 +9,4 @@ The link:https://github.com/marketplace/actions/update-ddns[GitHub Action] allow
 
 - - -
 [.text-center]
-link:Access%20DApp%20ENS[<< How to access a DApp after .ETH update?] | link:Registering%20CRYPTO%020name[Registering a .CRYPTO Name >>]
+link:Access%20DApp%20ENS[<< How to access a DApp after .ETH update?] | link:Registering%20CRYPTO%20name[Registering a .CRYPTO Name >>]

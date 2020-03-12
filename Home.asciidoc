@@ -9,11 +9,11 @@ image::assets/ddns-action.jpg[ddns-action]
   * link:IPFS[IPFS]
     - link:Upload%20IPFS[Upload to IPFS]
   * link:ENS[ENS]
-    - link:Registering%20ETH%020name[Registering a .ETH Name]
+    - link:Registering%20ETH%20name[Registering a .ETH Name]
     - link:Setup%20Pipeline%20ETH[Setup pipeline with .ETH update]
     - link:Access%20DApp%20ENS[How to access a DApp after .ETH update?]
   * link:CNS[CNS]
-    - link:Registering%20CRYPTO%020name[Registering a .CRYPTO Name]
+    - link:Registering%20CRYPTO%20name[Registering a .CRYPTO Name]
     - link:Setup%20pipeline%20CRYPTO[Setup pipeline with .CRYPTO update]
 2. Configuration
 

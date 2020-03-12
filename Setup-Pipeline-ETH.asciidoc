@@ -1,6 +1,6 @@
 ### Requirements
 
-1. Before setting up a pipeline the ENS name should be configured, it should have a resolver. Take a look on link:Registering%20ETH%020name[prev] page
+1. Before setting up a pipeline the ENS name should be configured, it should have a resolver. Take a look on link:Registering%20ETH%20name[prev] page
 
 2. link:Basic%20Pipeline[Basic pipeline] should be configured with link:Upload%20IPFS[step which provides IPFS hash]
 
