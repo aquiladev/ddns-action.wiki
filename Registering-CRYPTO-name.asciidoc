@@ -8,34 +8,37 @@ On desktop, this could be Chrome with the extension MetaMask, or the browser Bra
 In your browser, go to link:https://unstoppabledomains.com[unstoppabledomains.com]
 
 #### Step 3: Pass sign up process
+[.text-center]
 image::assets/ud-signup.png[unstoppabledomains-signup]
 
-#### Step 4: Login and search for `.crypto` name
+#### Step 4: Search for your desired .crypto name
+Login and search for `.crypto` name
+[.text-center]
 image::assets/ud-search.png[unstoppabledomains-search]
 
-#### Step 5: Add `.crypto` name to a cart and go to Checkout page
-Choose a suitable payment type and complete payment
-
+#### Step 5: Checkout
+Add `.crypto` name to a cart and go to Checkout page. Choose a suitable payment type and complete payment
+[.text-center]
 image::assets/ud-checkout.png[unstoppabledomains-checkout]
 
 #### Step 6: Connect Wallet to your account
 Go to Account Settings page and click `Add wallet` button. You need to connect your MetaMask account to the web site in an appeared popup.
-
+[.text-center]
 image::assets/ud-wallet.png[unstoppabledomains-wallet]
 
-#### Step 7: Claim your name
+#### Step 7: Claim your domain name
 Go to My Domains page, select domain name and click `Claim`
-
+[.text-center]
 image::assets/ud-claim.png[unstoppabledomains-claim]
 The process takes time, there is manual approval. You will need to wait for a while.
 
 #### Step 8: Manage domain name
 After all you will be able to manage your domains. Go to My Domains page and click `Manage` button for the domain name.
-
+[.text-center]
 image::assets/ud-manage.png[unstoppabledomains-manage]
 
 #### Step 9: Set Resolver
-In order to do this, you need to add at least one cryptocurrency address (eg owner of the name).
+In order to do this, you need to add at least one cryptocurrency address (e.g. owner of the name).
 
 - - -
 [.text-center]

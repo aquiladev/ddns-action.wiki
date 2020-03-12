@@ -1,0 +1,15 @@
+## Check CNS record
+In order to check updated IPFS hash in CNS, you need to open My Domains page, click `Manage` button for the domain name. Then you need to open `Website` tab.
+[.text-center]
+image::assets/ud-ipfs-record.png[unstoppabledomains-ipfs-record]
+
+## Access DApp
+1. You should install link:https://unstoppabledomains.com/extension[Chrome Extension]. The Extension allows Chrom browser to handle `.crypto` domain names.
+2. Type `.crypto` (e.g. ddns-action.crypto) domain name in Chrome browser and you will be redirected to the DApp
+
+[.text-center]
+image::assets/crypto-access.png[crypto-access]
+
+- - -
+[.text-center]
+link:Setup%20Pipeline%20CRYPTO[<< Setup pipeline with .CRYPTO update] | link:Configuration[Configuration >>]
