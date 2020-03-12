@@ -39,4 +39,4 @@ In order to do this, you need to add at least one cryptocurrency address (eg own
 
 - - -
 [.text-center]
-link:CNS[<< CNS] | link:Setup%20pipeline%20CRYPTO[Setup pipeline with .CRYPTO update >>]
+link:CNS[<< CNS] | link:Setup%20Pipeline%20CRYPTO[Setup pipeline with .CRYPTO update >>]

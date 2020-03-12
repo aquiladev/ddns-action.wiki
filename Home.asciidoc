@@ -14,7 +14,8 @@ image::assets/ddns-action.jpg[ddns-action]
     - link:Access%20DApp%20ENS[How to access a DApp after .ETH update?]
   * link:CNS[CNS]
     - link:Registering%20CRYPTO%20name[Registering a .CRYPTO Name]
-    - link:Setup%20pipeline%20CRYPTO[Setup pipeline with .CRYPTO update]
+    - link:Setup%20Pipeline%20CRYPTO[Setup pipeline with .CRYPTO update]
+    - link:Access%20DApp%20CNS[How to access a DApp after .CRYPTO update?]
 2. Configuration
 
 - - -

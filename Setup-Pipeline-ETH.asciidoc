@@ -4,7 +4,7 @@
 
 2. link:Basic%20Pipeline[Basic pipeline] should be configured with link:Upload%20IPFS[step which provides IPFS hash]
 
-### Step
+### Pipeline step
 Open and add the step to `main.yml`
 ```
 - uses: aquiladev/ddns-action@v0.1.1
