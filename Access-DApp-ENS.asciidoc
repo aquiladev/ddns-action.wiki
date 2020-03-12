@@ -7,3 +7,7 @@ image::assets/ens-domain.png[ens-domain]
 Access your DApp through http://eth.link
 [.text-center]
 image::assets/eth-access.png[eth-access]
+
+- - -
+[.text-center]
+link:Setup%20Pipeline%20ETH[<< Setup pipeline with .ETH update] | link:CNS[CNS >>]

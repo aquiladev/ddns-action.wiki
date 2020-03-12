@@ -1,4 +1,4 @@
-DDNS(Distributed Domain Name System) update action. Currently, it supports ENS and CNS.
+**DDNS(Distributed Domain Name System)** update action. Currently, it supports **ENS** and **CNS**.
 
 [.text-center]
 image::assets/ddns-action.jpg[ddns-action]
@@ -13,8 +13,8 @@ image::assets/ddns-action.jpg[ddns-action]
     - link:Setup%20Pipeline%20ETH[Setup pipeline with .ETH update]
     - link:Access%20DApp%20ENS[How to access a DApp after .ETH update?]
   * link:CNS[CNS]
-    - Buying and configuring domain name
-    - Updating CNS in a pipeline
+    - link:Registering%20CRYPTO%020name[Registering a .CRYPTO Name]
+    - link:Setup%20pipeline%20CRYPTO[Setup pipeline with .CRYPTO update]
 2. Configuration
 
 - - -

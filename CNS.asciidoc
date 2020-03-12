@@ -1,0 +1,12 @@
+[.text-center]
+image::assets/ud.png[unstoppabledomains]
+
+link:https://unstoppabledomains.com[Unstoppable Domains] launching domain names on blockchain technology. The domain names can be used for both payments and websites. A domain name can’t be taken down by the players that typically participating in the domain name system. Hence, the name Unstoppable Domains. Another value is that It can replace your cryptocurrency addresses with one single human-readable name.
+
+Unstoppable Domains provides `.crypto` (aka CNS) domain names for the entire crypto community.
+
+The link:https://github.com/marketplace/actions/update-ddns[GitHub Action] allows updating `.crypto` name during pipeline execution.
+
+- - -
+[.text-center]
+link:Access%20DApp%20ENS[<< How to access a DApp after .ETH update?] | link:Registering%20CRYPTO%020name[Registering a .CRYPTO Name >>]

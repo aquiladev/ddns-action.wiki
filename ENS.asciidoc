@@ -3,8 +3,7 @@ image::assets/ens.png[ENS]
 
 link:https://ens.domains[Ethereum Name Service (ENS)], a distributed, open, and extensible naming system based on the Ethereum blockchain. It maps human-readable names like `alice.eth` to machine-readable identifiers such as Ethereum addresses, content hashes, and metadata.
 
-### GitHub Action
-DDNS update is GitHub Action, which allows updating ENS name.
+The link:https://github.com/marketplace/actions/update-ddns[GitHub Action] allows updating `.eth` name during pipeline execution.
 
 - - -
 [.text-center]

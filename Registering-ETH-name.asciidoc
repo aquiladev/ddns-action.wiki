@@ -1,5 +1,5 @@
 This shortened guide will give you instructions of how to register a new .ETH name.
-For more detaild take a look at this link:https://medium.com/the-ethereum-name-service/step-by-step-guide-to-registering-a-eth-name-on-the-new-ens-registrar-c07d3ab9d6a6[step-by-step tutorial] for rgistering .ETH name.
+For more detaild take a look at this link:https://medium.com/the-ethereum-name-service/step-by-step-guide-to-registering-a-eth-name-on-the-new-ens-registrar-c07d3ab9d6a6[step-by-step tutorial] for registering .ETH name.
 
 #### Step 1: Open your Ethereum-enabled browser
 On desktop, this could be Chrome with the extension MetaMask, or the browser Brave with MetaMask (which comes built-in) enabled.
